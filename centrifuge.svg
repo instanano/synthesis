@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -30 380 420">
+<style>@keyframes centrifuge-spin{to{transform:rotate(1turn)}}.centrifuge-spin{animation:centrifuge-spin 2s linear infinite}</style>
+<defs>
+<linearGradient id="centrifuge-top"><stop stop-color="#b2b2b2"/><stop offset=".15" stop-color="#e2e2e2"/><stop offset=".876" stop-color="#e2e2e2"/><stop offset="1" stop-color="#b2b2b2"/></linearGradient>
+<linearGradient id="centrifuge-rim" x2="0" y2="1"><stop stop-color="#9c9c9c"/><stop offset="1" stop-color="#cfcfcf"/></linearGradient>
+<linearGradient id="centrifuge-bowl" x2="0" y2="1"><stop stop-color="#4d4d4d"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient>
+<linearGradient id="centrifuge-rotor" x2="1" y2="1"><stop stop-color="#cdcdcd"/><stop offset="1" stop-color="#8d8d8d"/></linearGradient>
+<linearGradient id="centrifuge-metal"><stop stop-color="#8f8f8f"/><stop offset=".35" stop-color="#a5a5a5"/><stop offset="1" stop-color="#5a5a5a"/></linearGradient>
+<linearGradient id="centrifuge-dial-edge" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#d6d6d6"/><stop offset=".5" stop-color="#8f8f8f"/><stop offset="1" stop-color="#4f4f4f"/></linearGradient>
+<linearGradient id="centrifuge-dial-side"><stop stop-color="#989898"/><stop offset="1" stop-color="#5c5c5c"/></linearGradient>
+</defs>
+<path fill="url(#centrifuge-top)" d="M60 60h250c11 0 17 6 20 20l39 212H1L40 80c3-14 9-20 20-20"/>
+<rect y="272" width="370" height="116" rx="20" fill="#a6a6a6"/>
+<ellipse cx="185" cy="164" rx="132" ry="84" fill="url(#centrifuge-rim)"/>
+<ellipse cx="185" cy="164" rx="122" ry="77" fill="url(#centrifuge-bowl)"/>
+<path fill="url(#centrifuge-metal)" d="M88 170v8a97 61 0 0 0 194 0v-8z"/>
+<ellipse cx="185" cy="170" rx="97" ry="61" fill="url(#centrifuge-rotor)"/>
+<g transform="translate(185 170)scale(1 .63)"><g class="centrifuge-spin" fill="none" stroke-linecap="round">
+<circle r="70" pathLength="8" stroke="#dcdcdc" stroke-width="40" stroke-dasharray="0 1"/>
+<circle r="70" pathLength="8" stroke="#3c3837" stroke-width="33" stroke-dasharray="0 1"/></g></g>
+<path fill="url(#centrifuge-metal)" d="M164 159v10a21 13 0 0 0 42 0v-10z"/><ellipse cx="185" cy="159" rx="21" ry="13" fill="#c4c4c4"/>
+<ellipse cx="185" cy="164" rx="122" ry="77" fill="#add8e6" opacity=".25"/>
+<g opacity=".13"><circle cx="49.5" cy="336.62" r="26.5"/><circle cx="215.5" cy="336.62" r="26.5"/><circle cx="49" cy="335.12" r="26.5"/><circle cx="215" cy="335.12" r="26.5"/></g><g fill="url(#centrifuge-dial-side)"><path d="M22 326.88v6.24a26 26 0 0 0 52 0v-6.24z"/><path d="M188 326.88v6.24a26 26 0 0 0 52 0v-6.24z"/></g><g fill="url(#centrifuge-dial-edge)"><circle cx="48" cy="326.88" r="26"/><circle cx="214" cy="326.88" r="26"/></g><g fill="#8c8c8c"><circle cx="48" cy="326.88" r="21.84"/><circle cx="214" cy="326.88" r="21.84"/></g>
+<g fill="#d3d3d3"><rect x="84" y="310" width="92" height="38" rx="10"/><rect x="250" y="310" width="92" height="38" rx="10"/></g>
+<g font-family="arial" font-size="20" text-anchor="middle"><text x="130" y="336" fill="#8b0000">{{rpm=5000}}<tspan font-size="14" dx="3">rpm</tspan></text><text x="296" y="336" fill="#444">{{time=30 min}}</text></g>
+</svg>

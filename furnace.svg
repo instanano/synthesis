@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 40 430 386">
+<style>@keyframes furnace-glow{50%{opacity:1}}.furnace-glow{opacity:.45;animation:furnace-glow 2s ease-in-out infinite}@keyframes furnace-gas{0%{opacity:.3;transform:scale(.15)}45%{opacity:1;transform:translate(90px,var(--y))}to{opacity:.3;transform:translate(200px)scale(.15)}}@keyframes furnace-exhaust{to{opacity:0;transform:translate(14px,-5px)scale(2.2)}}.furnace-gas{animation:furnace-gas 4s linear infinite}.furnace-exhaust{animation:furnace-exhaust 2s linear infinite}</style>
+<defs>
+<linearGradient id="furnace-frame" x2="0" y2="1"><stop stop-color="#686868"/><stop offset="1" stop-color="#cbcbcb"/></linearGradient>
+<linearGradient id="furnace-shade"><stop stop-color="#fff" stop-opacity=".5"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-opacity=".35"/></linearGradient>
+<radialGradient id="furnace-heat"><stop stop-color="#ff7a3c" stop-opacity=".75"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
+<radialGradient id="furnace-shadow"><stop stop-opacity=".5"/><stop offset="1" stop-opacity="0"/></radialGradient>
+<linearGradient id="furnace-top"><stop stop-color="#b2b2b2"/><stop offset=".15" stop-color="#e2e2e2"/><stop offset=".876" stop-color="#e2e2e2"/><stop offset="1" stop-color="#b2b2b2"/></linearGradient>
+<linearGradient id="furnace-dial-edge" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#d6d6d6"/><stop offset=".5" stop-color="#8f8f8f"/><stop offset="1" stop-color="#4f4f4f"/></linearGradient>
+<linearGradient id="furnace-dial-side"><stop stop-color="#989898"/><stop offset="1" stop-color="#5c5c5c"/></linearGradient>
+<path id="furnace-coil" d="M108 266v-92h22v92h22v-92h22v92h22v-92h22v92h22v-92h22v92"/>
+<path id="furnace-crucible" d="M143 236l10 62q2 9 32 9t32-9l10-62z"/>
+<path id="furnace-powder" d="M147 236c18-3 24-22 38-22s20 19 38 22a38 7.5 0 0 1-76 0"/>
+<linearGradient id="furnace-tube" x2="0" y2="1"><stop stop-color="#a9b4b9"/><stop offset=".3" stop-color="#f7fafb"/><stop offset=".65" stop-color="#dfe7ea"/><stop offset="1" stop-color="#94a0a6"/></linearGradient>
+<radialGradient id="furnace-cloud"><stop stop-color="{{gascolor=#a6dcf7}}" stop-opacity=".85"/><stop offset=".5" stop-color="{{gascolor=#a6dcf7}}" stop-opacity=".4"/><stop offset="1" stop-color="{{gascolor=#a6dcf7}}" stop-opacity="0"/></radialGradient>
+</defs>
+<g style="opacity:{{pipes=1}}"><path fill="url(#furnace-tube)" d="M2 205h20v14H2zM348 205h20v14h-20z"/><ellipse cx="2" cy="212" rx="2.5" ry="7" fill="#7f8b91"/><ellipse cx="368" cy="212" rx="2.5" ry="7" fill="#b4bfc4"/>
+<g fill="#7d7d7d"><rect x="14" y="200" width="10" height="24" rx="3"/><rect x="346" y="200" width="10" height="24" rx="3"/></g></g>
+<g style="opacity:{{gas=0}}" transform="translate(370 212)" fill="url(#furnace-cloud)"><circle class="furnace-exhaust" r="8"/><circle class="furnace-exhaust" r="8" style="animation-delay:-.7s"/><circle class="furnace-exhaust" r="8" style="animation-delay:-1.4s"/></g>
+<path fill="url(#furnace-top)" d="M59 42h252c10 0 14 5 19 18 6 14 13 32 19 47H21l19-47c5-13 9-18 19-18"/>
+<rect x="20" y="95" width="330" height="329" rx="18" fill="#a6a6a6"/>
+<rect x="54" y="116" width="262" height="222" rx="18" fill="url(#furnace-frame)"/>
+<path fill="#4a4340" d="M68 130h234l-36 30H104z"/><path fill="#7b706a" d="M68 130l36 30v124l-36 40z"/><path fill="#685e59" d="M302 130l-36 30v124l36 40z"/>
+<path fill="#a39488" d="M68 324l36-40h162l36 40z"/><path fill="#5b514c" d="M104 160h162v124H104z"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><use href="#furnace-coil" stroke="#a8452f" stroke-width="7"/>
+<g class="furnace-glow"><use href="#furnace-coil" stroke="#ff6a33" stroke-opacity=".3" stroke-width="15"/><use href="#furnace-coil" stroke="#ff6a33" stroke-width="7"/><use href="#furnace-coil" stroke="#ffc08f" stroke-width="3"/></g></g>
+<ellipse class="furnace-glow" cx="185" cy="227" rx="130" ry="105" fill="url(#furnace-heat)"/>
+<g style="opacity:{{pipes=1}}" fill="#26211f"><ellipse cx="85" cy="212" rx="3" ry="8"/><ellipse cx="285" cy="212" rx="3" ry="8"/></g>
+<g style="opacity:{{gas=0}}" transform="translate(85 212)" fill="url(#furnace-cloud)"><ellipse class="furnace-gas" rx="60" ry="40" style="--y:-30px"/><ellipse class="furnace-gas" rx="54" ry="36" style="--y:20px;animation-delay:-.4s"/><ellipse class="furnace-gas" rx="51" ry="34" style="--y:-52px;animation-delay:-.8s"/><ellipse class="furnace-gas" rx="66" ry="44" style="--y:-6px;animation-delay:-1.2s"/><ellipse class="furnace-gas" rx="51" ry="34" style="--y:36px;animation-delay:-1.6s"/><ellipse class="furnace-gas" rx="60" ry="40" style="--y:-40px;animation-delay:-2.0s"/><ellipse class="furnace-gas" rx="63" ry="42" style="--y:8px;animation-delay:-2.4s"/><ellipse class="furnace-gas" rx="69" ry="46" style="--y:-20px;animation-delay:-2.8s"/><ellipse class="furnace-gas" rx="48" ry="32" style="--y:44px;animation-delay:-3.2s"/><ellipse class="furnace-gas" rx="54" ry="36" style="--y:-46px;animation-delay:-3.6s"/></g>
+<g transform="translate(46.2 76.8)scale(.75)"><ellipse cx="188" cy="306" rx="46" ry="9" fill="url(#furnace-shadow)"/>
+<use href="#furnace-crucible" fill="#e9e6e2"/><use href="#furnace-crucible" fill="url(#furnace-shade)"/>
+<ellipse cx="185" cy="236" rx="44" ry="10" fill="#f4f2ef"/><ellipse cx="185" cy="236" rx="38" ry="7.5" fill="#8b8580"/>
+<use href="#furnace-powder" fill="{{sample=#696969}}"/><use href="#furnace-powder" fill="url(#furnace-shade)"/></g>
+<g opacity=".13"><circle cx="72.5" cy="387.7" r="23"/><circle cx="217.5" cy="387.7" r="23"/><circle cx="72" cy="386.2" r="23"/><circle cx="217" cy="386.2" r="23"/></g><g fill="url(#furnace-dial-side)"><path d="M48.5 378.8v5.4a22.5 22.5 0 0 0 45 0v-5.4z"/><path d="M193.5 378.8v5.4a22.5 22.5 0 0 0 45 0v-5.4z"/></g><g fill="url(#furnace-dial-edge)"><circle cx="71" cy="378.8" r="22.5"/><circle cx="216" cy="378.8" r="22.5"/></g><g fill="#8c8c8c"><circle cx="71" cy="378.8" r="18.9"/><circle cx="216" cy="378.8" r="18.9"/></g>
+<g fill="#d3d3d3"><rect x="103" y="365" width="78" height="34" rx="9"/><rect x="248" y="365" width="78" height="34" rx="9"/></g>
+<g font-family="arial" font-size="19" text-anchor="middle"><text x="142" y="388.5" fill="#8b0000">{{temperature=650}}<tspan font-size="14" dx="3">°C</tspan></text><text x="287" y="388.5" fill="#444">{{time=2 Hrs}}</text></g>
+</svg>

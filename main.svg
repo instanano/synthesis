@@ -1,106 +1,116 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 475">
-<g style="opacity:{{stand=1}}" transform="translate(0 0) scale(1)"><rect x="25" y="30" width="10" height="440" fill="#5e5e5e"/><rect x="25" y="464" width="320" height="10" fill="#5e5e5e"/></g>
+<style>
+@keyframes flask-wave{to{transform:translate(-400px)}}
+@keyframes flask-bubble{12%,80%{opacity:.85}to{offset-distance:100%}}
+@keyframes flask-leaf{0%,50%,to{opacity:1;transform:scale(.5,.85);animation-timing-function:cubic-bezier(.47,0,.75,.72)}25%{offset-distance:25%;transform:rotate(40deg)}50%{offset-distance:50%}75%{offset-distance:75%;transform:rotate(-40deg)scale(.7);opacity:.6}to{offset-distance:100%}}
+@keyframes filter-drip{to{transform:translateY(178px)}}
+@keyframes dropper-drip{to{transform:translate(-50px,355px)}}
+.flask-wave{animation:flask-wave .5s linear infinite}
+.flask-bubble{opacity:0;offset-rotate:0deg;animation:flask-bubble 3s linear infinite}
+.flask-leaf{offset-rotate:0deg;animation:flask-leaf 3s cubic-bezier(.39,.58,.57,1) infinite}
+</style>
+<defs>
+<linearGradient id="main-rod"><stop stop-color="#4c4c4c"/><stop offset=".35" stop-color="#8f8f8f"/><stop offset="1" stop-color="#474747"/></linearGradient>
+<linearGradient id="main-clip" x2="0" y2="1"><stop stop-color="#6a6a6a"/><stop offset=".3" stop-color="#858585"/><stop offset="1" stop-color="#434343"/></linearGradient>
+<radialGradient id="main-shadow"><stop stop-opacity=".35"/><stop offset="1" stop-opacity="0"/></radialGradient>
+<linearGradient id="bath-inside" x2="0" y2="1"><stop stop-color="#8f8f8f" stop-opacity=".36"/><stop offset="1" stop-color="#d8d8d8" stop-opacity=".2"/></linearGradient>
+<linearGradient id="bath-shade"><stop stop-color="#444" stop-opacity=".13"/><stop offset=".07" stop-color="#666" stop-opacity=".07"/><stop offset=".3" stop-color="#888" stop-opacity=".03"/><stop offset=".65" stop-color="#777" stop-opacity=".03"/><stop offset=".92" stop-color="#555" stop-opacity=".12"/><stop offset="1" stop-color="#333" stop-opacity=".18"/></linearGradient>
+<linearGradient id="bath-base" x2="0" y2="1"><stop offset=".78" stop-color="#444" stop-opacity="0"/><stop offset="1" stop-color="#444" stop-opacity=".13"/></linearGradient>
+<linearGradient id="bath-rim"><stop stop-color="#bababa"/><stop offset=".25" stop-color="#d9d9d9"/><stop offset=".6" stop-color="#cfcfcf"/><stop offset="1" stop-color="#a9a9a9"/></linearGradient>
+<g id="bath-back"><ellipse cx="110" cy="73" rx="118" ry="8" fill="url(#main-shadow)" opacity=".22"/><ellipse cx="110" cy="13" rx="109" ry="8" fill="url(#bath-inside)"/><ellipse cx="110" cy="27" rx="106" ry="8" opacity=".5"/><path fill="url(#bath-rim)" opacity=".8" d="M1 13a109 8 0 0 1 218 0h-5a104 5 0 0 0-208 0z"/></g>
+<g id="bath-front"><path opacity=".2" d="M4 27a106 8 0 0 0 212 0V57q0 11-15 14-91 11-182 0-15-3-15-14z"/><path fill="url(#bath-shade)" d="M1 13a109 8 0 0 0 218 0V58q0 12-16 15-93 11-186 0-16-3-16-15z"/><path fill="url(#bath-base)" d="M1 13a109 8 0 0 0 218 0V58q0 12-16 15-93 11-186 0-16-3-16-15z"/><path fill="#444" opacity=".05" d="M1 13a109 8 0 0 0 218 0v4a109 9 0 0 1-218 0z"/><path fill="#444" opacity=".05" d="M1 13a109 8 0 0 0 218 0v2a109 8.5 0 0 1-218 0z"/><path fill="url(#bath-rim)" opacity=".8" d="M1 13a109 8 0 0 0 218 0h-5a104 5 0 0 1-208 0z"/></g>
+</defs>
+<g style="opacity:{{stand=1}}"><path fill="url(#main-rod)" d="M25 30h10v440H25z"/><path fill="url(#main-clip)" d="M25 464h320v10H25z"/></g>
 
-<g style="opacity:{{stirrer=1}}" transform="translate(0 336) scale(1)">
-<defs><linearGradient id="Grd-0" x1="0" y1="24" x2="370" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b2b2b2"/><stop offset="0.15" stop-color="#e2e2e2"/><stop offset="0.876" stop-color="#e2e2e2"/><stop offset="1" stop-color="#b2b2b2"/></linearGradient></defs>
-<path fill="url(#Grd-0)" d="M35,0L334,0C345,0,349,6,354,20C358,30,365,41,369,53L1.2,52L15,20C20,7,24,0,35,0Z"/>
-<rect rx="20" ry="20" width="370" height="100" fill="#a6a6a6" transform="translate(0,39)"/>
-<ellipse stroke="#8b0000" stroke-width="7" fill="#808080" rx="33" ry="33" transform="translate(60,89)"/>
-<ellipse stroke="#8b0000" stroke-width="7" fill="#808080" rx="33" ry="33" transform="translate(230,89)"/>
-<rect rx="10" ry="10" width="75" height="40" fill="#d3d3d3" transform="translate(100,69)"/>
-<rect rx="10" ry="10" width="70" height="40" fill="#d3d3d3" transform="translate(270,69)"/>
-<text font-size="20" font-family="arial" fill="#444" transform="translate(108,98)">{{rpm=900}}</text>
-<text font-size="20" font-family="arial" fill="#8b0000" transform="translate(280,98)">{{temperature=30}}</text>
-<text font-size="14" font-family="arial" fill="#000" transform="translate(146,97)">rpm</text>
-<text font-size="14" font-family="arial" fill="#8b0000" transform="translate(318,97)">°C</text></g>
+<g style="opacity:{{stirrer=1}}" transform="translate(0 336)" font-family="arial" font-size="20">
+<linearGradient id="stirrer-top"><stop stop-color="#b2b2b2"/><stop offset=".15" stop-color="#e2e2e2"/><stop offset=".876" stop-color="#e2e2e2"/><stop offset="1" stop-color="#b2b2b2"/></linearGradient>
+<linearGradient id="stirrer-dial-edge" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#d6d6d6"/><stop offset=".5" stop-color="#8f8f8f"/><stop offset="1" stop-color="#4f4f4f"/></linearGradient>
+<linearGradient id="stirrer-dial-side"><stop stop-color="#989898"/><stop offset="1" stop-color="#5c5c5c"/></linearGradient>
+<path fill="url(#stirrer-top)" d="M35 0h299c11 0 15 6 20 20 4 10 11 21 15 33H1l14-33C20 7 24 0 35 0"/>
+<rect y="39" width="370" height="100" rx="20" fill="#a6a6a6"/>
+<ellipse cx="187" cy="24" rx="70" ry="6" fill="url(#main-shadow)" opacity=".5"/>
+<g opacity=".13"><circle cx="63.5" cy="95.36" r="28.5"/><circle cx="233.5" cy="95.36" r="28.5"/><circle cx="63" cy="93.86" r="28.5"/><circle cx="233" cy="93.86" r="28.5"/></g><g fill="url(#stirrer-dial-side)"><path d="M34 85.14v6.72a28 28 0 0 0 56 0v-6.72z"/><path d="M204 85.14v6.72a28 28 0 0 0 56 0v-6.72z"/></g><g fill="url(#stirrer-dial-edge)"><circle cx="62" cy="85.14" r="28"/><circle cx="232" cy="85.14" r="28"/></g><g fill="#8c8c8c"><circle cx="62" cy="85.14" r="23.52"/><circle cx="232" cy="85.14" r="23.52"/></g>
+<g fill="#d3d3d3"><rect x="100" y="69" width="75" height="40" rx="10"/><rect x="270" y="69" width="70" height="40" rx="10"/></g>
+<g text-anchor="middle"><text x="137.5" y="96" fill="#444">{{rpm=900}}<tspan font-size="14" dx="3" fill="#000">rpm</tspan></text><text x="305" y="96" fill="#8b0000">{{temperature=30}}<tspan font-size="14" dx="3">°C</tspan></text></g></g>
 
 <g style="opacity:{{reflux=1}}">
-<defs><linearGradient id="Gradient-0" x1="50.5" y1="80.5" x2="-1" y2="81" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#707070" stop-opacity="0.39"/><stop offset="0.525" stop-color="#ffffff" stop-opacity="0.23"/><stop offset="1" stop-color="#dfdfdf" stop-opacity="0.41"/></linearGradient></defs>
-<rect x="165" y="0" rx="20" ry="10" width="45" height="170" fill="#d3d3d3"/>
-<rect x="175" y="0" rx="20" ry="10" width="25" height="160" fill="#add8e6"/>
-<rect x="130" y="20" rx="0" ry="0" width="35" height="20" fill="#d3d3d3"/>
-<rect x="130" y="120" rx="0" ry="0" width="35" height="20" fill="#d3d3d3"/>
-<rect x="130" y="25" rx="0" ry="0" width="40" height="10" fill="#add8e6"/>
-<rect x="130" y="125" rx="0" ry="0" width="40" height="10" fill="#add8e6"/>
-<rect rx="20" ry="10" width="45" height="170" fill="url(#Gradient-0)" transform="translate(165,0)"/></g>
+<linearGradient id="reflux-glass" x1="1" x2="0"><stop stop-color="#707070" stop-opacity=".39"/><stop offset=".525" stop-color="#fff" stop-opacity=".23"/><stop offset="1" stop-color="#dfdfdf" stop-opacity=".41"/></linearGradient>
+<g fill="#d3d3d3"><rect x="165" width="45" height="170" rx="20" ry="10"/><path d="M130 20h35v20h-35zM130 120h35v20h-35z"/></g>
+<g fill="#add8e6"><rect x="175" width="25" height="160" rx="12.5" ry="10"/><path d="M130 25h40v10h-40zM130 125h40v10h-40z"/></g>
+<rect x="165" width="45" height="170" rx="20" ry="10" fill="url(#reflux-glass)"/>
+<linearGradient id="reflux-shade"><stop offset=".35" stop-color="#333" stop-opacity="0"/><stop offset="1" stop-color="#333" stop-opacity=".08"/></linearGradient>
+<linearGradient id="reflux-port" x2="0" y2="1"><stop offset=".35" stop-color="#333" stop-opacity="0"/><stop offset="1" stop-color="#333" stop-opacity=".24"/></linearGradient>
+<radialGradient id="reflux-joint" cx="0"><stop stop-color="#333" stop-opacity=".2"/><stop offset="1" stop-color="#333" stop-opacity="0"/></radialGradient>
+<rect x="165" width="45" height="170" rx="20" ry="10" fill="url(#reflux-shade)"/><g id="reflux-mouth"><path fill="url(#reflux-port)" d="M130 20h35v20h-35z"/><path fill="url(#reflux-joint)" d="M165 14h20v36h-20z"/></g><use href="#reflux-mouth" y="100"/></g>
+
+<g style="opacity:{{oilbath=1}}" transform="translate(55 275)scale(1.2)"><use href="#bath-back" fill="#dbc177"/></g>
+<g style="opacity:{{icebath=0}}" transform="translate(55 275)scale(1.2)"><use href="#bath-back" fill="#a8d3e2"/></g>
 
 <g style="opacity:{{rb2n=1}}">
-<linearGradient id="grdneck2" x1="0" y1="19" x2="65" y2="17.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f2f2f2"></stop><stop offset="0.6" stop-color="#d5d5d5"></stop></linearGradient>
-<rect width="45" height="60" fill="url(#grdneck2)" transform="translate(245,180) rotate(30)"></rect></g>
+<linearGradient id="side-neck"><stop stop-color="#f2f2f2"/><stop offset=".87" stop-color="#d5d5d5"/></linearGradient>
+<rect width="45" height="60" fill="url(#side-neck)" transform="translate(245 180)rotate(30)"/></g>
 
-<g style="opacity:{{rbgas=0}}">
-<rect x="115" y="210" width="15" height="50" fill="#eeeeee"></rect>
-<rect x="100" y="210" width="20" height="15" fill="#eeeeee"></rect>
-<rect x="90" y="210" width="15" height="15" fill="#b9b9b9"></rect></g>
+<g style="opacity:{{rbgas=0}}"><path fill="#eee" d="M100 210h30v50h-15v-35h-15z"/><path fill="#b9b9b9" d="M90 210h15v15H90z"/></g>
 
-<g style="opacity:{{rb=1}}" transform="translate(110 150) scale(0.42)">
-<ellipse rx="185" ry="185" cx="185" cy="313" fill="#eeeeee" stroke="#eeeeee"/>
-<g><style>@keyframes wavedown{0%{transform:translate(0px,0px)}100%{transform:translate(400px,0px)}}
-@keyframes waveup{0%{transform:translate(0px,0px)}100%{transform:translate(-400px,0px)}}</style>
-<mask id="on" mask-type="alpha">
-<g style="--h:{{solventheight=200}}px;transform:translateY(calc(-1*var(--h)))"><path d="M-100,730 q100,20,200,0 t 200 0 200 0 200 0 200 0 200 0 200 0 200 0 200 0" stroke="#eeeeee" stroke-width="400" style="animation: 0.5s linear infinite both waveup"/>
-<path d="M-500,710 q100,20,200,0 t 200 0 200 0 200 0 200 0 200 0 200 0 200 0 200 0" stroke="#eeeeee" stroke-width="400" opacity="0.5" style="animation: 0.5s linear infinite both wavedown;"/></g></mask>
-<mask id="off" mask-type="alpha"><g style="--h:{{solventheight=200}}px;transform:translateY(calc(-1*var(--h)))"><path d="M-100,730 H1000" stroke="#eeeeee" stroke-width="400"/></g></mask>
-<ellipse fill="{{solvent=lightblue}}" mask="url(#{{stirring=on}})" rx="180" ry="180" cx="185" cy="313" stroke="#eeeeee"/></g>
-<g><radialGradient id="grdRB" cx="90" cy="250" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.6" stop-color="#e4e4e4" stop-opacity="0.2"/><stop offset="1" stop-color="#555555" stop-opacity="0.4"/></radialGradient>
-<ellipse cx="185" cy="313" rx="185" ry="185" fill="url(#grdRB)"/></g>
-<g><linearGradient id="grdNeck" x1="0" y1="0.38" x2="1" y2="0.35" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#f2f2f2"/><stop offset="0.5" stop-color="#efefef"/><stop offset="1" stop-color="#d3d3d3"/></linearGradient><mask id="opacNeck" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox"><rect x="0" y="0" width="1" height="1" fill="url(#opacNeckX)"/></mask><linearGradient id="opacNeckX" x1="0%" y1="100%" x2="0%" y2="0%" gradientUnits="objectBoundingBox"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="18%" stop-color="white" stop-opacity="1"/><stop offset="100%" stop-color="white" stop-opacity="1"/></linearGradient>
-<rect x="115" y="65" width="145" height="95" fill="url(#grdNeck)" mask="url(#opacNeck)"/></g></g>
-	
-<g style="opacity:{{bubbles=0}}" transform="translate(100 150) scale(0.42)">
-<style>.b{fill:#d1cfd1;offset-rotate:0deg}
-@keyframes mo{from{offset-distance:0%}to{offset-distance:100%}}
-@keyframes o{from{opacity:0}to{opacity:.4}}</style>
-<ellipse id="bbl1" rx="20" ry="20" class="b" style="opacity:0;animation:o 0s steps(1,end) both,mo 3s linear 0s infinite both;offset-path:path('M230,450C350,350,170,150,150,60')"/>
-<ellipse id="bbl2" rx="15" ry="15" class="b" style="opacity:0;animation:o 1s steps(1,end) both,mo 3s linear 1s infinite both;offset-path:path('M190,460C50,360,130,190,230,50')"/>
-<ellipse id="bbl3" rx="20" ry="20" class="b" style="opacity:0;animation:o 2s steps(1,end) both,mo 3s linear 2s infinite both;offset-path:path('M200,460C240,300,130,130,210,60')"/></g>
-	
-<g style="opacity:{{leaves=0}}" transform="translate(95 200) scale(0.9)" opacity="0.6">
-<style>.leaves{fill:#83c193;offset-rotate:0deg;animation:spin 1.2s linear infinite both,mo 1.2s linear infinite both}
-@keyframes spin{from{transform:rotate(0) scale(var(--s)) translate(var(--x),var(--y))}to{transform:rotate(1turn) scale(var(--s)) translate(var(--x),var(--y))}}
-@keyframes mo{0%{offset-distance:0%}50%{offset-distance:var(--d1,50%)}90%{offset-distance:var(--d2,90%)}to{offset-distance:100%}}</style>
-<path class="leaves" d="M11,-1C13,7,14,15,14,23C-15,37,-30,42,-28,47C-26,51,-10,40,15,29C16,36,17,42,17,48L-58,66C-63,29,-35,0,11,-1Z" style="--x:21px;--y:-32px;--s:.3;--d1:41.293%;--d2:93.04%;offset-path:path('M30,98C30,125,65,162,112,159C167,114,113,92,48,94C38,94,41,97,30,98')"/>
-<path class="leaves" d="M0,0C3,16,5,33,6,49L72,68C73,24,52,-4,0,0Z" style="--x:-46px;--y:-30px;--s:.3;--d1:53.73%;--d2:91.603%;offset-path:path('M97,92C26,77,15,114,75,141C143,162,122,105,114,101C109,97,110,96,97,92')"/>
-<path class="leaves" d="M0,-1L-74,15C-71,34,-66,52,-57,70L1,52C2,43,2,35,2,26C-10,33,-18,42,-21,38C-26,34,-1,21,1,19C2,12,1,5,0,-1Z" style="--x:36px;--y:-35px;--s:.2;--d1:40.66%;--d2:85.019%;offset-path:path('M44,123C68,168,85,158,126,137C183,113,122,93,78,112C69,116,49,114,44,123')"/>
-<path class="leaves" d="M0,0L66,19C64,39,57,68,51,82L1,66C1,47,2,19,0,0Z" style="--x:-33px;--y:-41px;--s:.3;--d1:62.718%;--d2:100%;offset-path:path('M110,151C172,127,107,72,65,103C71,124,74,157,110,151')"/>
-<path class="leaves" d="M0,0L55,-17C56,-3,51,17,57,16C61,17,61,6,61,-6L110,12C93,50,76,84,64,86C37,62,16,32,0,0Z" style="--x:-55px;--y:-35px;--s:.3;--d1:50.853%;--d2:90.457%;offset-path:path('M151,113C92,85,51,86,45,132C82,160,121,154,138,135C144,128,149,122,151,114')"/></g>
+<g style="opacity:{{rb=1}}" transform="translate(110 150)scale(.42)">
+<radialGradient id="flask-shade" cx=".27" cy=".27" r=".78"><stop stop-color="#fff"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset=".65" stop-color="#777" stop-opacity=".12"/><stop offset="1" stop-color="#3c3c3c" stop-opacity=".55"/></radialGradient>
+<linearGradient id="flask-neck" y1=".38" y2=".35"><stop stop-color="#f2f2f2"/><stop offset=".5" stop-color="#efefef"/><stop offset="1" stop-color="#d3d3d3"/></linearGradient>
+<linearGradient id="flask-neck-fade" x2="0" y1="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".18" stop-color="#fff"/></linearGradient>
+<mask id="flask-neck-mask"><path fill="url(#flask-neck-fade)" d="M115 65h145v95H115z"/></mask>
+<mask id="flask-stirring-on" mask-type="alpha"><g transform="translate(0 -{{solventheight=200}})" stroke="#eee" stroke-width="400">
+<path class="flask-wave" d="M-100 730q100 20 200 0t200 0 200 0 200 0 200 0 200 0"/>
+<path class="flask-wave" d="M-100 710q100 20 200 0t200 0 200 0 200 0 200 0 200 0" opacity=".5" style="animation-direction:reverse"/></g></mask>
+<mask id="flask-stirring-off" mask-type="alpha"><path d="M-100 730H1000" transform="translate(0 -{{solventheight=200}})" stroke="#eee" stroke-width="400"/></mask>
+<circle cx="185" cy="313" r="185.5" fill="#eee"/>
+<circle cx="185" cy="313" r="180" fill="{{solvent=lightblue}}" stroke="#eee" mask="url(#flask-stirring-{{stirring=on}})"/>
+<circle cx="185" cy="313" r="185" fill="url(#flask-shade)"/>
+<path fill="url(#flask-neck)" d="M115 65h145v95H115z" mask="url(#flask-neck-mask)"/></g>
 
-<g style="opacity:{{oilbath=1}}" transform="translate(55 275) scale(1.2)">
-<path fill="none" stroke="#989898" stroke-width="5" d="M215,23L215,78C215,90.1503,205.15,100,193,100L22,100C9.84974,100,0,90.1503,0,78L0,23" transform="translate(2.5,-23)"></path>
-<path opacity="0.1" fill="#dbc177" d="M210,29L210,75C210,86.0457,201.046,95,190,95L20,95C8.95431,95,0,86.0457,0,75L0,29C0,29,210,29,210,29Z" transform="translate(5,-20)"></path></g>
+<g style="opacity:{{bubbles=0}}" transform="translate(100 150)scale(.42)" fill="url(#bubble-shade)">
+<radialGradient id="bubble-shade" cx=".35" cy=".3" r=".75"><stop stop-color="#fff" stop-opacity=".8"/><stop offset=".55" stop-color="{{solvent=lightblue}}" stop-opacity=".55"/><stop offset="1" stop-color="color-mix(in srgb,{{solvent=lightblue}},#555 30%)" stop-opacity=".8"/></radialGradient>
+<circle class="flask-bubble" r="20" style="offset-path:path('M230 450C350 350 170 150 150 60')"/>
+<circle class="flask-bubble" r="15" style="animation-delay:1s;offset-path:path('M190 460C50 360 130 190 230 50')"/>
+<circle class="flask-bubble" r="20" style="animation-delay:2s;offset-path:path('M200 460C240 300 130 130 210 60')"/></g>
 
-<g style="opacity:{{icebath=0}}" transform="translate(55 275) scale(1.2)">
-<path fill="none" stroke="#989898" stroke-width="5" d="M215,23L215,78C215,90.1503,205.15,100,193,100L22,100C9.84974,100,0,90.1503,0,78L0,23" transform="translate(2.5,-23)"></path>
-<path opacity="0.1" fill="#a8d3e2" d="M210,29L210,75C210,86.0457,201.046,95,190,95L20,95C8.95431,95,0,86.0457,0,75L0,29C0,29,210,29,210,29Z" transform="translate(5,-20)"></path>
-<g opacity="0.8" fill="#ffffff"><rect x="10" y="15" rx="5" ry="5" width="15" height="15"/><rect x="15" y="38" rx="5" ry="5" width="30" height="15"/><rect x="40" y="58" rx="5" ry="5" width="20" height="15"/><rect x="188" y="10" rx="5" ry="5" width="25" height="15"/><rect x="185" y="35" rx="5" ry="5" width="15" height="15"/><rect x="170" y="58" rx="5" ry="5" width="30" height="15"/></g></g>
+<g style="opacity:{{leaves=0}}" transform="translate(95 200)scale(.9)" fill="url(#leaf-shade)">
+<linearGradient id="leaf-shade" x2="1" y2="1"><stop stop-color="#9bd3a8"/><stop offset="1" stop-color="#5a9c6c"/></linearGradient>
+<path class="flask-leaf" d="M9.6-9.9C10.2-7.5 10.5-5.1 10.5-2.7C1.8 1.5-2.7 3-2.1 4.5C-1.5 5.7 3.3 2.4 10.8-.9C11.1 1.2 11.4 3 11.4 4.8L-11.1 10.2C-12.6-.9-4.2-9.6 9.6-9.9z" style="offset-path:path('M161 122a58 12 -3 1 1-116 0a58 12 -3 1 1 116 0')"/>
+<path class="flask-leaf" d="M-13.8-9C-12.9-4.2-12.3 .9-12 5.7L7.8 11.4C8.1-1.8 1.8-10.2-13.8-9z" style="animation-delay:-0.6s;offset-path:path('M137 147a34 10 3 1 1-68 0a34 10 3 1 1 68 0')"/>
+<path class="flask-leaf" d="M7.2-7.2L-7.6-4C-7-.2-6 3.4-4.2 7L7.4 3.4C7.6 1.6 7.6 0 7.6-1.8C5.2-.4 3.6 1.4 3 .6C2-.2 7-2.8 7.4-3.2C7.6-4.6 7.4-6 7.2-7.2z" style="animation-delay:-1.2s;offset-path:path('M157 128a54 12 3 1 1-108 0a54 12 3 1 1 108 0')"/>
+<path class="flask-leaf" d="M-9.9-12.3L9.9-6.6C9.3-.6 7.2 8.1 5.4 12.3L-9.6 7.5C-9.6 1.8-9.3-6.6-9.9-12.3z" style="animation-delay:-1.8s;offset-path:path('M147 138a44 12 -4 1 1-88 0a44 12 -4 1 1 88 0')"/>
+<path class="flask-leaf" d="M-16.5-10.5L0-15.6C.3-11.4-1.2-5.4 .6-5.7C1.8-5.4 1.8-8.7 1.8-12.3L16.5-6.9C11.4 4.5 6.3 14.7 2.7 15.3C-5.4 8.1-11.7-.9-16.5-10.5z" style="animation-delay:-2.4s;offset-path:path('M153 126a50 12 2 1 1-100 0a50 12 2 1 1 100 0')"/></g>
 
-<g style="opacity:{{filter=0}}" transform="translate(130 0) scale(0.8)">
-<style>@keyframes f_01{0%{transform:translate(75px,180px)} 100%{transform:translate(75px,358px)}}</style>
-<radialGradient id="Gradient-0--inject-3" cx="-0.639698" cy="6.85349" r="71.5" fx="-0.639698" fy="6.85349" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"></stop><stop offset="1" stop-color="#d1cfd1"></stop></radialGradient>
-<path fill="{{filtersolvent=lightblue}}" opacity="0.5" d="M0,-9C0,-6,-2,-4,-5,-4C-8,-4,-10,-6,-10,-9C-10,-12,-8,-19,-5,-19C-2,-19,0,-12,0,-9Z" style="animation: 0.8s linear infinite both f_01;"></path>
-<path d="M0,0C5,20,33,55,59,78L58,156L82,144L83,78C105,59,130,34,143,0Z" fill="#eeeeee" stroke-width="6" transform="translate(0,13.5)"></path>
-<path fill="{{filtersolvent=lightblue}}" opacity="0.8" d="M27,35C38,51,41,53,64,77L63,153L78,146L78,77C100,54,103,56,118,35C80,41,60,41,27,35Z" stroke-width="6" transform="translate(0,13.5)"></path>
-<ellipse rx="71.5" ry="13.5" fill="url(#Gradient-0--inject-3)" transform="translate(71.5,13.5)"></ellipse></g>
+<g style="opacity:{{oilbath=1}}" transform="translate(55 275)scale(1.2)"><use href="#bath-front" fill="#dbc177"/></g>
+<g style="opacity:{{icebath=0}}" transform="translate(55 275)scale(1.2)"><use href="#bath-front" fill="#a8d3e2"/>
+<linearGradient id="ice-cube" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bfdce7"/></linearGradient>
+<g opacity=".85" fill="url(#ice-cube)"><rect x="10" y="28" width="15" height="15" rx="5"/><rect x="15" y="44" width="30" height="15" rx="5"/><rect x="40" y="58" width="20" height="15" rx="5"/><rect x="188" y="24" width="25" height="15" rx="5"/><rect x="185" y="42" width="15" height="15" rx="5"/><rect x="170" y="58" width="30" height="15" rx="5"/></g></g>
 
-<g style="opacity:{{dropper=0}}" transform="translate(260 50) scale(0.4)">
-<style>@keyframes a0_t { 0% { transform: translate(10px,245px); } 100% { transform: translate(-40px,600px); } }</style>
-<rect rx="30" ry="100" width="130" height="50" fill="#cd853f" stroke="none" stroke-width="1px" transform="translate(202.64,52.7157) rotate(-45) translate(-65,-25)"/>
-<rect rx="30" ry="100" width="240" height="50" fill="#d3d3d3" stroke="none" stroke-width="1px" transform="translate(91.5305,163.825) rotate(-45) translate(-120,-25)"/>
-<rect fill="{{droppersolvent=lightblue}}" opacity="0.8" rx="30" ry="100" width="140" height="35" stroke="none" stroke-width="1px" transform="translate(52.8718,202.877) rotate(-45) translate(-70,-17.5)"/>
-<rect  rx="50" ry="10" width="30" height="80" fill="#d2691e" stroke="none" stroke-width="1px" transform="translate(79,92) rotate(-45) translate(50,20)"/>
-<path fill="{{droppersolvent=lightblue}}" opacity="0.5" d="M10,0C10,5,5,10,0,10C-5,10,-10,5,-10,0C-10,-5,-5,-19,0,-19C5,-19,10,-5,10,0Z" transform="translate(10,245)" style="animation: 1s linear infinite both a0_t;"/></g>
+<g style="opacity:{{filter=0}}" transform="translate(130)scale(.8)">
+<radialGradient id="filter-rim" cy="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d1cfd1"/></radialGradient>
+<path fill="{{filtersolvent=lightblue}}" opacity=".5" d="M75 171c0 3-2 5-5 5s-5-2-5-5 2-10 5-10 5 7 5 10" style="animation:filter-drip .8s linear infinite"/>
+<path fill="#eee" d="M0 13.5c5 20 33 55 59 78l-1 78 24-12 1-66c22-19 47-44 60-78z"/>
+<path fill="{{filtersolvent=lightblue}}" opacity=".8" d="M27 48.5c11 16 14 18 37 42l-1 76 15-7V90.5c22-23 25-21 40-42-38 6-58 6-91 0"/>
+<linearGradient id="filter-shade" gradientUnits="userSpaceOnUse" x1="115" y1="54" x2="72" y2="21"><stop stop-color="#333" stop-opacity=".28"/><stop offset=".5" stop-color="#333" stop-opacity=".1"/><stop offset="1" stop-color="#333" stop-opacity="0"/></linearGradient>
+<linearGradient id="filter-stem"><stop offset=".3" stop-color="#333" stop-opacity="0"/><stop offset="1" stop-color="#333" stop-opacity=".23"/></linearGradient>
+<path fill="url(#filter-shade)" d="M0 13.5c5 20 33 55 59 78h24c22-19 47-44 60-78z"/><path fill="url(#filter-stem)" d="M59 91.5l-1 78 24-12 1-66z"/>
+<ellipse cx="71.5" cy="13.5" rx="71.5" ry="13.5" fill="url(#filter-rim)"/></g>
 
-<g style="opacity:{{clip1=1}}" transform="translate(0 0) scale(1)">
-<rect x="30" y="72" width="150" height="10" fill="#5e5e5e" stroke="none" stroke-width="1px"/>
-<rect x="150" y="65" rx="15" ry="15" width="75" height="25" fill="#5e5e5e" stroke="none" stroke-width="1px"/></g>
+<g style="opacity:{{dropper=0}}" transform="translate(260 50)scale(.4)">
+<g transform="rotate(-45)"><rect x="41" y="155.6" width="130" height="50" rx="30" ry="25" fill="#cd853f"/>
+<rect x="-171.1" y="155.6" width="240" height="50" rx="30" ry="25" fill="#d3d3d3"/>
+<rect x="-176.1" y="163.3" width="140" height="35" rx="30" ry="17.5" fill="{{droppersolvent=lightblue}}" opacity=".8"/>
+<linearGradient id="dropper-shade" x2="0" y2="1"><stop offset=".3" stop-color="#333" stop-opacity="0"/><stop offset="1" stop-color="#333" stop-opacity=".32"/></linearGradient>
+<rect x="-171.1" y="155.6" width="342" height="50" rx="30" ry="25" fill="url(#dropper-shade)"/>
+<rect x="40.8" y="140.9" width="30" height="80" rx="15" ry="10" fill="#d2691e"/><rect x="40.8" y="140.9" width="30" height="80" rx="15" ry="10" fill="url(#dropper-shade)"/></g>
+<path fill="{{droppersolvent=lightblue}}" opacity=".5" d="M20 245c0 5-5 10-10 10s-10-5-10-10 5-19 10-19 10 14 10 19" style="animation:dropper-drip 1s linear infinite"/></g>
 
-<g style="opacity:{{clip2=1}}" transform="translate(0 0) scale(1)">
-<rect x="30" y="192" width="150" height="10" fill="#5e5e5e" stroke="none" stroke-width="1px"/>
-<rect x="150" y="185" rx="15" ry="15" width="75" height="25" fill="#5e5e5e" stroke="none" stroke-width="1px"/></g>
+<g style="opacity:{{clip1=1}}" fill="url(#main-clip)"><path d="M30 72h150v10H30z"/><rect x="150" y="65" width="75" height="25" rx="15" ry="12.5"/></g>
+<g style="opacity:{{clip2=1}}" fill="url(#main-clip)"><path d="M30 192h150v10H30z"/><rect x="150" y="185" width="75" height="25" rx="15" ry="12.5"/></g>
 
-<g style="opacity:{{rb=1}}" transform="translate(110 150) scale(0.42)"><linearGradient id="grdCap" x1="0" y1="0.5" x2="1" y2="0.5" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#e5e5e5"/><stop offset="1" stop-color="#b1b1b1"/></linearGradient>
-<rect x="85" y="0" rx="30" width="200" height="66" fill="url(#grdCap)"/></g>
-
-<g style="opacity:{{rb2n=1}}"><linearGradient id="grdneck2-2" x1="0" y1="16.5" x2="93" y2="16.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e5e5e5"></stop><stop offset="1" stop-color="#b0afb0"></stop></linearGradient>
-<rect rx="12" width="65" height="26" fill="url(#grdneck2-2)" transform="translate(240,170) rotate(30)"></rect></g>
+<g style="opacity:{{rb=1}}"><linearGradient id="flask-cap"><stop stop-color="#e5e5e5"/><stop offset="1" stop-color="#b1b1b1"/></linearGradient>
+<rect x="145.7" y="150" width="84" height="27.7" rx="12.6" fill="url(#flask-cap)"/></g>
+<g style="opacity:{{rb2n=1}}"><linearGradient id="side-cap"><stop stop-color="#e5e5e5"/><stop offset="1" stop-color="#c0bfc0"/></linearGradient>
+<rect width="65" height="26" rx="12" fill="url(#side-cap)" transform="translate(240 170)rotate(30)"/>
+<radialGradient id="side-joint" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(22.5 42)rotate(16)scale(27 9)"><stop stop-color="#e3e3e3"/><stop offset=".5" stop-color="#e3e3e3" stop-opacity=".6"/><stop offset="1" stop-color="#e3e3e3" stop-opacity="0"/></radialGradient>
+<path fill="url(#side-joint)" d="M-12 40A77.7 77.7 0 0 1 57 62.6L40 80H0z" transform="translate(245 180)rotate(30)"/></g>
 </svg>
