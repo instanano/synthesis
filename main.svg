@@ -2,12 +2,12 @@
 <style>
 @keyframes flask-wave{to{transform:translate(-400px)}}
 @keyframes flask-bubble{12%,80%{opacity:.85}to{offset-distance:100%}}
-@keyframes flask-leaf{0%,50%,to{opacity:1;transform:scale(.5,.85);animation-timing-function:cubic-bezier(.47,0,.75,.72)}25%{offset-distance:25%;transform:rotate(40deg)}50%{offset-distance:50%}75%{offset-distance:75%;transform:rotate(-40deg)scale(.7);opacity:.6}to{offset-distance:100%}}
+@keyframes flask-solid{0%,50%,to{opacity:1;transform:scale(.5,.85);animation-timing-function:cubic-bezier(.47,0,.75,.72)}25%{offset-distance:25%;transform:rotate(40deg)}50%{offset-distance:50%}75%{offset-distance:75%;transform:rotate(-40deg)scale(.7);opacity:.6}to{offset-distance:100%}}
 @keyframes filter-drip{to{transform:translateY(178px)}}
 @keyframes dropper-drip{to{transform:translate(-50px,355px)}}
 .flask-wave{animation:flask-wave .5s linear infinite}
 .flask-bubble{opacity:0;offset-rotate:0deg;animation:flask-bubble 3s linear infinite}
-.flask-leaf{offset-rotate:0deg;animation:flask-leaf 3s cubic-bezier(.39,.58,.57,1) infinite}
+.flask-solid{offset-rotate:0deg;animation:flask-solid 3s cubic-bezier(.39,.58,.57,1) infinite}
 </style>
 <defs>
 <linearGradient id="main-rod"><stop stop-color="#4c4c4c"/><stop offset=".35" stop-color="#8f8f8f"/><stop offset="1" stop-color="#474747"/></linearGradient>
@@ -72,13 +72,13 @@
 <circle class="flask-bubble" r="15" style="animation-delay:1s;offset-path:path('M190 460C50 360 130 190 230 50')"/>
 <circle class="flask-bubble" r="20" style="animation-delay:2s;offset-path:path('M200 460C240 300 130 130 210 60')"/></g>
 
-<g style="opacity:{{leaves=0}}" transform="translate(95 200)scale(.9)" fill="url(#leaf-shade)">
-<linearGradient id="leaf-shade" x2="1" y2="1"><stop stop-color="#9bd3a8"/><stop offset="1" stop-color="#5a9c6c"/></linearGradient>
-<path class="flask-leaf" d="M9.6-9.9C10.2-7.5 10.5-5.1 10.5-2.7C1.8 1.5-2.7 3-2.1 4.5C-1.5 5.7 3.3 2.4 10.8-.9C11.1 1.2 11.4 3 11.4 4.8L-11.1 10.2C-12.6-.9-4.2-9.6 9.6-9.9z" style="offset-path:path('M161 122a58 12 -3 1 1-116 0a58 12 -3 1 1 116 0')"/>
-<path class="flask-leaf" d="M-13.8-9C-12.9-4.2-12.3 .9-12 5.7L7.8 11.4C8.1-1.8 1.8-10.2-13.8-9z" style="animation-delay:-0.6s;offset-path:path('M137 147a34 10 3 1 1-68 0a34 10 3 1 1 68 0')"/>
-<path class="flask-leaf" d="M7.2-7.2L-7.6-4C-7-.2-6 3.4-4.2 7L7.4 3.4C7.6 1.6 7.6 0 7.6-1.8C5.2-.4 3.6 1.4 3 .6C2-.2 7-2.8 7.4-3.2C7.6-4.6 7.4-6 7.2-7.2z" style="animation-delay:-1.2s;offset-path:path('M157 128a54 12 3 1 1-108 0a54 12 3 1 1 108 0')"/>
-<path class="flask-leaf" d="M-9.9-12.3L9.9-6.6C9.3-.6 7.2 8.1 5.4 12.3L-9.6 7.5C-9.6 1.8-9.3-6.6-9.9-12.3z" style="animation-delay:-1.8s;offset-path:path('M147 138a44 12 -4 1 1-88 0a44 12 -4 1 1 88 0')"/>
-<path class="flask-leaf" d="M-16.5-10.5L0-15.6C.3-11.4-1.2-5.4 .6-5.7C1.8-5.4 1.8-8.7 1.8-12.3L16.5-6.9C11.4 4.5 6.3 14.7 2.7 15.3C-5.4 8.1-11.7-.9-16.5-10.5z" style="animation-delay:-2.4s;offset-path:path('M153 126a50 12 2 1 1-100 0a50 12 2 1 1 100 0')"/></g>
+<g style="opacity:{{solids=0}};opacity:{{leaves}}" transform="translate(95 200)scale(.9)" fill="url(#solid-shade)">
+<linearGradient id="solid-shade" x2="1" y2="1"><stop stop-color="color-mix(in srgb,{{solidcolor=#5a9c6c}} 57%,#fff)"/><stop offset="1" stop-color="{{solidcolor=#5a9c6c}}"/></linearGradient>
+<path class="flask-solid" d="M9.6-9.9C10.2-7.5 10.5-5.1 10.5-2.7C1.8 1.5-2.7 3-2.1 4.5C-1.5 5.7 3.3 2.4 10.8-.9C11.1 1.2 11.4 3 11.4 4.8L-11.1 10.2C-12.6-.9-4.2-9.6 9.6-9.9z" style="offset-path:path('M161 122a58 12 -3 1 1-116 0a58 12 -3 1 1 116 0')"/>
+<path class="flask-solid" d="M-13.8-9C-12.9-4.2-12.3 .9-12 5.7L7.8 11.4C8.1-1.8 1.8-10.2-13.8-9z" style="animation-delay:-0.6s;offset-path:path('M137 147a34 10 3 1 1-68 0a34 10 3 1 1 68 0')"/>
+<path class="flask-solid" d="M7.2-7.2L-7.6-4C-7-.2-6 3.4-4.2 7L7.4 3.4C7.6 1.6 7.6 0 7.6-1.8C5.2-.4 3.6 1.4 3 .6C2-.2 7-2.8 7.4-3.2C7.6-4.6 7.4-6 7.2-7.2z" style="animation-delay:-1.2s;offset-path:path('M157 128a54 12 3 1 1-108 0a54 12 3 1 1 108 0')"/>
+<path class="flask-solid" d="M-9.9-12.3L9.9-6.6C9.3-.6 7.2 8.1 5.4 12.3L-9.6 7.5C-9.6 1.8-9.3-6.6-9.9-12.3z" style="animation-delay:-1.8s;offset-path:path('M147 138a44 12 -4 1 1-88 0a44 12 -4 1 1 88 0')"/>
+<path class="flask-solid" d="M-16.5-10.5L0-15.6C.3-11.4-1.2-5.4 .6-5.7C1.8-5.4 1.8-8.7 1.8-12.3L16.5-6.9C11.4 4.5 6.3 14.7 2.7 15.3C-5.4 8.1-11.7-.9-16.5-10.5z" style="animation-delay:-2.4s;offset-path:path('M153 126a50 12 2 1 1-100 0a50 12 2 1 1 100 0')"/></g>
 
 <g style="opacity:{{oilbath=1}}" transform="translate(55 275)scale(1.2)"><use href="#bath-front" fill="#dbc177"/></g>
 <g style="opacity:{{icebath=0}}" transform="translate(55 275)scale(1.2)"><use href="#bath-front" fill="#a8d3e2"/>
